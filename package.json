@@ -1,0 +1,32 @@
+{
+  "name": "food",
+  "version": "0.0.0",
+  "description": "A TypeScript project.",
+  "homepage": "https://github.com/Jeenil/food",
+  "bugs": {
+    "url": "https://github.com/Jeenil/food/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jeenil/food.git"
+  },
+  "license": "MIT",
+  "author": "Jeenil",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bun run ./scripts/build.ts",
+    "lint": "bun run ./scripts/lint.ts",
+    "publish": "complete-cli publish",
+    "start": "bun run ./src/main.ts",
+    "update": "complete-cli update"
+  },
+  "devDependencies": {
+    "complete-cli": "1.5.23",
+    "complete-lint": "5.11.0",
+    "complete-node": "16.4.1",
+    "typescript": "6.0.3"
+  }
+}
